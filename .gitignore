@@ -1,5 +1,6 @@
 *.json
 *.exe
+*.ini
 /contents/
 # Byte-compiled / optimized / DLL files
 __pycache__/
