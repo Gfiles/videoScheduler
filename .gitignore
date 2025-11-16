@@ -1,3 +1,6 @@
+*.json
+*.exe
+/contents/
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
